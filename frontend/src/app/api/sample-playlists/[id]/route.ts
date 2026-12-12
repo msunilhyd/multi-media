@@ -15,3 +15,5 @@ export async function GET(_request: NextRequest, { params }: { params: { id: str
     return NextResponse.json({ error: 'Failed to fetch admin playlist' }, { status: 500 });
   }
 }
+
+export const dynamic = 'force-dynamic';

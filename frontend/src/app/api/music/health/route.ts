@@ -39,3 +39,5 @@ export async function GET() {
     status: result.status === 'ok' ? 200 : 503,
   });
 }
+
+export const dynamic = 'force-dynamic';

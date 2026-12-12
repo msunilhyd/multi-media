@@ -23,3 +23,5 @@ Crawl-delay: 1
     },
   });
 }
+
+export const dynamic = 'force-dynamic';

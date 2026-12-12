@@ -30,3 +30,4 @@ export async function GET(request: NextRequest, { params }: { params: { id: stri
     );
   }
 }
+export const dynamic = 'force-dynamic';
