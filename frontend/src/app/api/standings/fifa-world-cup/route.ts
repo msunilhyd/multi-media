@@ -17,3 +17,5 @@ export async function GET() {
     return NextResponse.json([], { status: 502 });
   }
 }
+
+export const dynamic = 'force-dynamic';
